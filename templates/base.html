@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+            crossorigin="anonymous"
+        />
+        <title>{% block title %}{% endblock %}</title>
+    </head>
+    <body>
+        <nav class="navbar navbar-dark bg-dark">
+            <a href={% url "rates:index" %} div class="navbar-brand">Exchange</a>
+            <span class="navbar-text">
+                <a href="/admin/" class="me-2" target="_blank">Admin</a>
+                <a href="/api/v1/" class="me-2" target="_blank">Api</a>
+            </span>
+        </nav>
+        <main class="container">{% block content %}{% endblock %}</main>
+    </body>
+</html>

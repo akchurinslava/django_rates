@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block title %}Exchange{% endblock %}
+{% block content %}
+<table class="table mt-5 table-border table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for rate in rates %}
+        <tr>
+            <td><a href={% url "rates:single_rate" rate.id %}>{{ rate.title }}</a></td>
+            {% comment %} <td><a href={{ rate.id }}> {{ rate.title }} </a></td> {% endcomment %}
+            <td>{{ rate.category }}</td>
+            <td>{{ rate.price }}</td>
+            <td><button class="btn btn-primary">Buy</button></td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

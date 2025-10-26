@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.venv
+.git
+.env
+logs
+dump
+node_modules/
+node_modules/.cache/
+.cache/
+*.json.cache

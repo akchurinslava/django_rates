@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}{{ rate.title }}{% endblock %}
+{% block content %}
+
+<h1>Title: {{ rate.title }}</h1>
+<h2>Category: {{ rate.category }}</h2>
+<h3>Price: {{ rate.price }}</h3>
+<button class="btn btn-primary">Buy</button>
+
+{% endblock %}

@@ -1,0 +1,16 @@
+.py[cod]
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.venv
+.DS_Store
+.vscode
+.env
+logs
+dump
+node_modules/
+node_modules/.cache/
+.cache/
+*.json.cache
+base/config.py
